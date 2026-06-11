@@ -1,0 +1,244 @@
+/* ========== RESET & BASE ========== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #020B17;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: #fff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ========== ANNOUNCEMENT BAR ========== */
+.announcement-bar {
+    background-color: #36C9D6;
+    color: #000;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+}
+
+.announcement-bar a {
+    font-weight: bold;
+    text-decoration: underline;
+    margin-left: 0.5rem;
+}
+
+/* ========== NAVIGATION ========== */
+nav {
+    background-color: #151718;
+    padding: 1rem;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.nav-list a {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    padding: 0.4rem 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.nav-list a:hover {
+    border-bottom-color: #36C9D6;
+}
+
+/* ========== HERO ========== */
+.hero {
+    background: url("../html/imags/backgrounds/97f46cfaf052cd1efa732ba59cdf7664.jpg") center/cover no-repeat;
+    min-height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    text-transform: uppercase;
+    text-shadow: 0 0 20px #36C9D6;
+}
+
+.hero p {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    text-shadow: 0 0 10px #36C9D6;
+    margin-top: 0.5rem;
+}
+
+/* ========== SECTION TITLES ========== */
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #36C9D6;
+    text-transform: uppercase;
+    margin: 3rem 0 2rem;
+}
+
+/* ========== SPEAKERS GRID ========== */
+.speakers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.speaker-card {
+    background-color: #151718;
+    border: 2px solid rgba(22, 19, 19, 0.74);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.3s, transform 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.speaker-card:hover {
+    border-color: #36C9D6;
+    transform: translateY(-5px);
+}
+
+.speaker-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background-color: #36C9D6;
+    /* fallback if image missing */
+}
+
+.speaker-info {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.speaker-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.3rem;
+}
+
+.speaker-role {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 1rem;
+}
+
+.speaker-topics {
+    list-style: none;
+    font-size: 0.85rem;
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.speaker-topics li::before {
+    content: "·";
+    color: #36C9D6;
+    margin-right: 0.5rem;
+}
+
+/* ========== TESTIMONIALS ========== */
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.testimonial-card {
+    background-color: #151718;
+    border: 2px solid #1c1c1c;
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.testimonial-card p {
+    font-size: 0.95rem;
+    color: #ddd;
+    margin-bottom: 1rem;
+}
+
+.read-more {
+    color: #36C9D6;
+    font-weight: bold;
+    text-align: right;
+    transition: color 0.2s;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+    color: #5be0ee;
+}
+
+/* ========== FAQ TEASER ========== */
+.faq-teaser {
+    max-width: 700px;
+    margin: 0 auto 4rem;
+    padding: 0 1rem;
+}
+
+.faq-item {
+    background-color: #151718;
+    border: 2px solid #1c1c1c;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.faq-item h3 {
+    font-size: 1.3rem;
+    color: #36C9D6;
+    margin-bottom: 0.8rem;
+}
+
+.faq-item p {
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.footer-content a {
+    color: #36C9D6;
+    margin: 0 0.5rem;
+}
+
+.footer-content a:hover {
+    text-decoration: underline;
+}

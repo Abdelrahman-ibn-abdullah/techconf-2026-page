@@ -1,0 +1,485 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #020B17;
+    font-family: 'Times New Roman', Times, serif;
+    /* justify-content: center; */
+    /* align-content: center; */
+
+}
+
+/* this is css part of the top banner */
+.announcement-bar {
+    width: 100%;
+    /* height: 2vh; */
+    margin: 3px;
+    padding: 2px 20px;
+    /* box-shadow: ; */
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+
+.thecolor-part {
+    width: 80vh;
+    background-color: #36C9D6;
+    padding: 10px;
+    margin: 2px auto;
+    border: 2px solid #36C9D6;
+    border-radius: 5px;
+}
+
+.thecolor-part p {
+    text-transform: capitalize;
+}
+
+.tech-span {
+    padding: 0 10px;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.tickt-span {
+    text-transform: lowercase;
+}
+
+/* this is css part of the navigation part */
+
+nav {
+    display: flex;
+    /* width: 100vh; */
+    /* margin: 2px auto; */
+    padding: 10px;
+    background-color: #151718;
+    align-content: center;
+    justify-content: center;
+
+}
+
+.list-of-sections {
+    list-style: none;
+    display: flex;
+    gap: 7.5rem;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: white;
+    transition: transform 10s ease 1s;
+
+}
+
+#H-1:hover,
+#s-2:hover,
+#s-3:hover,
+#f-4:hover,
+#t-5:hover {
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 1px;
+    text-decoration-color: #36C9D6
+}
+
+/* this is the main banner and main tiltle part */
+
+.main-banner {
+    margin: 2px auto;
+    width: auto;
+    min-height: 30vh;
+    background-image: url("../html/imags/backgrounds/97f46cfaf052cd1efa732ba59cdf7664.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    align-content: center;
+
+}
+
+.main-banner h1 {
+    font-size: 70px;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 0 0 10px #36C9D6;
+}
+
+.main-banner p {
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: capitalize;
+    text-shadow: 0 0 10px #36C9D6;
+}
+
+/* this is for speaker section */
+
+.main-speaker-aritcles {
+    display: block;
+}
+
+.first-speaker {
+    margin: 10px 47px;
+    padding: 2px;
+    max-width: 29vh;
+    border: 3px solid rgb(22 19 19 / 74%);
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+    box-shadow: 0 0 10px #020B17;
+    transition: transform 4s ease 2s;
+
+}
+
+.first-speaker:hover {
+
+    border: 5px solid #36C9D6;
+
+}
+
+.speaker1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #36C9D6;
+}
+
+.first-speaker h3 {
+    font-size: 29px;
+    margin-top: -25px;
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+#postion-speaker1 {
+    font-size: 10px;
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 3px;
+}
+
+.first-speaker p {
+    font-size: 10px;
+    color: white;
+    text-transform: capitalize;
+    padding: 3px 10px;
+
+}
+
+.first-speaker hr {
+    width: 70%;
+    margin: 4px auto;
+    border-top: 2px solid gray;
+    text-align: center;
+}
+
+.first-speaker span {
+    color: aquamarine;
+}
+
+/* second speaker */
+
+.second-speaker {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -400px;
+    padding: 2px;
+    max-width: 29vh;
+    border: 3px solid rgb(22 19 19 / 74%);
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    box-shadow: 0 0 10px #020B17;
+    transition: transform 4s ease 2s;
+
+}
+
+.second-speaker:hover {
+
+    border: 5px solid #36C9D6;
+
+}
+
+.speaker2 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #36C9D6;
+}
+
+.second-speaker h3 {
+    font-size: 29px;
+    margin-top: -25px;
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+#postion-speaker2 {
+    font-size: 10px;
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 3px;
+}
+
+.second-speaker p {
+    font-size: 10px;
+    color: white;
+    text-transform: capitalize;
+    padding: 3px 10px;
+
+}
+
+.second-speaker hr {
+    width: 70%;
+    margin: 4px auto;
+    border-top: 2px solid gray;
+    text-align: center;
+}
+
+.second-speaker span {
+    color: aquamarine;
+}
+
+/* thidrd speaker */
+
+.third-speaker {
+    margin-left: auto;
+    margin-top: -400px;
+    padding: 2px;
+    max-width: 29vh;
+    border: 3px solid rgb(22 19 19 / 74%);
+    border-radius: 12px;
+    justify-content: center;
+    align-content: center;
+    box-shadow: 0 0 10px #020B17;
+    transition: transform 4s ease 2s;
+
+}
+
+.third-speaker:hover {
+
+    border: 5px solid #36C9D6;
+
+}
+
+.speaker3 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #36C9D6;
+}
+
+.third-speaker h3 {
+    font-size: 29px;
+    margin-top: -25px;
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+#postion-speaker3 {
+    font-size: 10px;
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 3px;
+}
+
+.third-speaker p {
+    font-size: 10px;
+    color: white;
+    text-transform: capitalize;
+    padding: 3px 10px;
+
+}
+
+.third-speaker hr {
+    width: 70%;
+    margin: 4px auto;
+    border-top: 2px solid gray;
+    text-align: center;
+}
+
+.third-speaker span {
+    color: aquamarine;
+}
+
+/* aricle sections */
+
+.what-saying {
+    color: #36C9D6;
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 6px;
+}
+
+.articals article {
+    float: left;
+    width: 45%;
+}
+
+/* firts article */
+
+.first-article {
+    border: 4px solid rgb(33, 28, 28);
+    border-radius: 10px;
+    width: 684px;
+    height: 118px;
+    margin: 20px 30px;
+    padding: 10px;
+    overflow: hidden;
+    background-color: #151718;
+
+}
+
+
+.first-article p {
+    color: white;
+
+}
+
+.first-article h6 {
+    font-size: 23px;
+    color: aqua;
+    text-align: right;
+    text-transform: capitalize;
+    transition: 0.3s;
+    margin-top: -4px;
+
+}
+
+.first-article h6 :hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: #0b4d53;
+}
+
+/* second article */
+
+.second-article {
+    border: 4px solid rgb(33, 28, 28);
+    border-radius: 10px;
+    width: 684px;
+    height: 118px;
+    margin: 20px 30px;
+    padding: 10px;
+    overflow: hidden;
+    background-color: #151718;
+
+}
+
+
+.second-article p {
+    color: white;
+
+}
+
+.second-article h6 {
+    font-size: 23px;
+    color: aqua;
+    text-align: right;
+    text-transform: capitalize;
+    transition: 0.3s;
+    margin-top: 10px;
+
+}
+
+.second-article h6 :hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: #0b4d53;
+}
+
+
+/* hover aricle */
+
+.third-article {
+    margin: 10px auto;
+    border: 4px solid rgba(2, 2, 2, 0.447);
+    width: 40%;
+    background-color: #151718;
+    padding: 10px;
+
+}
+
+.third-article h6 {
+    text-transform: uppercase;
+    color: white;
+    font-size: 26px;
+    text-align: center;
+}
+
+#faq {
+    text-transform: uppercase;
+    color: #36C9D6;
+    text-shadow: 0 0 10px #36C9D6;
+    font-size: 26px;
+}
+
+#s {
+    font-size: 26px;
+    color: #36C9D6;
+    text-shadow: 0 0 15px #36C9D6;
+
+}
+
+#ss {
+    color: rgb(57, 199, 211, 50%);
+    font-size: 26px;
+}
+
+/* four article */
+
+.four-article {
+    margin: 10px auto;
+    text-align: center;
+    border: 4px solid black;
+    background-color: #151718;
+    width: 50%;
+    padding: 10px;
+}
+
+.four-article h6 {
+    padding: 3px;
+    font-size: 26px;
+    color: #36C9D6;
+    text-align: center;
+    text-shadow: 0 0 10px #36C9D6;
+}
+
+.four-article p {
+    font-size: 15px;
+    color: white;
+
+}
+
+.clear {
+    clear: both;
+}
+
+/* the footer part */
+
+footer {
+    margin: 20px auto;
+    background-color: #000000;
+    text-align: center;
+}
+
+footer p {
+    margin: 3px 4px;
+    color: white;
+    width: 20%;
+    float: left;
+}
+
+.clear2 {
+    clear: both;
+}
